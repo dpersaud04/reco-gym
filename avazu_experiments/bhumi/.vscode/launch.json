@@ -1,0 +1,193 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "0 Make sample data (testing only)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "make-sample",
+        "-data",
+        "sample.gz"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "1 Check data (test-data)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "test-data"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2 Worked example UCB1 vs UCB-RS",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "example"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3 Replicate: 7 popularity levels",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "skew",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4a Sweep lambda",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "sweep",
+        "-sweep_param",
+        "lam",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4b Sweep N",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "sweep",
+        "-sweep_param",
+        "top_n",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4c Sweep alpha",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "sweep",
+        "-sweep_param",
+        "alpha",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4d Sweep theta",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "sweep",
+        "-sweep_param",
+        "theta",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4e Sweep K (50/100/200 ads)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "sweep",
+        "-sweep_param",
+        "num_products",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "5 Grid lambda x N",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "grid",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "6 Organic share 20/40/60%",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "split",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "7 New agents at levels 5-7",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "hybrid",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "8 Default vs tuned settings together",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/codebase_main.py",
+      "args": [
+        "-method",
+        "combined",
+        "-seeds",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
